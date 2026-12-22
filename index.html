@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시동 거는 고니 | 대전 오토월드 중고차 딜러 차팔고니</title>
+<meta name="claude:search" content="시동 거는 고니는 대전 오토월드 중고차 딜러 차팔고니의 홈페이지예요. 판매 중인 차량의 사진·영상·보험이력, 성능기록부 읽는 법 같은 중고차 이야기, 맛집·여행·캠핑 일상 기록, 블로그와 SNS 링크, 오시는 길을 확인할 수 있어요.">
+<meta name="description" content="대전 오토월드 중고차 딜러 차팔고니의 기록. 판매 차량, 중고차 이야기, 일상을 모았어요.">
+<meta property="og:title" content="시동 거는 고니 | 대전 오토월드 중고차 딜러 차팔고니">
+<meta property="og:description" content="판매 차량, 성능기록부 읽는 법, 맛집·여행·캠핑 일상까지 한곳에서 봐요.">
+<meta property="og:image" content="https://sidonggoni.github.io/caravan.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* layout idea: 도로 위의 홈페이지. 오렌지 차선이 섹션을 잇고, 사진은 뷰파인더 모서리로 프레임을 씌운다 */
+:root{
+  --ground:#141417;
+  --panel:#1d1e23;
+  --line:#34353c;
+  --text:#f4efe6;
+  --muted:#b4afa5;
+  --accent:#ff7a2f;
+  --display:'Black Han Sans','IBM Plex Sans KR',sans-serif;
+  --body:'IBM Plex Sans KR','Noto Sans KR',system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.7;word-break:keep-all;-webkit-text-size-adjust:100%}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{text-wrap:balance;margin:0}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(30px,5vw,44px);line-height:1.2;letter-spacing:.5px}
+p{margin:0}
+.road{height:6px;border-radius:3px;background:repeating-linear-gradient(90deg,var(--accent) 0 34px,transparent 34px 60px)}
+
+/* header */
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:20px;padding-bottom:20px}
+.brand{font-family:var(--display);font-size:26px;text-decoration:none;letter-spacing:1px}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+nav a{text-decoration:none;color:var(--muted);font-weight:500;padding:6px 0;font-size:16px}
+nav a:hover{color:var(--accent)}
+
+/* quick links */
+.quick{padding:4px 0 28px}
+.quick .wrap{display:flex;flex-direction:column;gap:12px;max-width:560px}
+.quick-top{font-family:var(--display);font-size:22px;text-align:center;margin-bottom:4px}
+.qbtn{display:flex;align-items:center;justify-content:center;min-height:58px;padding:12px 20px;border-radius:12px;border:2px solid var(--accent);font-size:19px;font-weight:700;text-decoration:none;color:var(--text);background:var(--panel)}
+.qbtn.solid{background:var(--accent);color:#141417}
+.qbtn:hover{border-color:#ff9459}
+.qbtn.solid:hover{background:#ff9459}
+
+/* start (처음 오신 분께) */
+.start{padding:8px 0 56px}
+.start .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.start a{display:flex;flex-direction:column;gap:6px;padding:22px;border:1px solid var(--line);border-radius:10px;background:var(--panel);text-decoration:none;min-height:120px}
+.start a:hover{border-color:var(--accent)}
+.start b{font-size:20px}
+.start b small{display:block;font-size:13px;color:var(--accent);font-weight:700;margin-bottom:2px}
+.start span{color:var(--muted);font-size:15px}
+@media (max-width:820px){.start .wrap{grid-template-columns:minmax(0,1fr)}}
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:-12px 0 28px}
+.chip{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.chip:hover{border-color:var(--accent);color:var(--text)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#141417}
+.brand small{font-family:var(--body);font-size:13px;color:var(--muted);letter-spacing:0;margin-left:10px;font-weight:500}
+/* first-visit additions */
+.proof{list-style:none;margin:0 0 4px;padding:0;display:flex;flex-direction:column;gap:6px}
+.proof li{position:relative;padding-left:26px;font-weight:500}
+.proof li::before{content:"";position:absolute;left:4px;top:.5em;width:7px;height:12px;border:solid var(--accent);border-width:0 3px 3px 0;transform:rotate(40deg)}
+.howto{margin-top:14px;color:var(--muted);font-size:15px}
+.howto b{color:var(--text)}
+.proof+.actions{margin-top:22px}
+.more{display:flex;justify-content:center;margin-top:28px}
+.more button{font:inherit;font-weight:700;min-height:48px;padding:0 28px;border-radius:999px;border:2px solid var(--accent);background:transparent;color:var(--text);cursor:pointer}
+.more button:hover{background:rgba(255,122,47,.14)}
+.fold{border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.fold>summary{cursor:pointer;list-style:none;min-height:52px;padding:14px 20px;font-weight:700;display:flex;align-items:center;justify-content:space-between}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary::after{content:"";width:10px;height:10px;border-right:3px solid var(--muted);border-bottom:3px solid var(--muted);transform:rotate(45deg);margin-left:12px;transition:transform .2s}
+.fold[open]>summary::after{transform:rotate(-135deg);border-color:var(--accent)}
+.fold>.fold-body{padding:4px 20px 22px}
+.cta-bar{display:none}
+@media (max-width:820px){
+  .cta-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:15;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(20,20,23,.96);border-top:1px solid var(--line)}
+  .cta-bar a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:10px;border:2px solid var(--accent);font-weight:700;text-decoration:none}
+  .cta-bar a.solid{background:var(--accent);color:#141417}
+  body{padding-bottom:76px}
+}
+/* hero */
+.hero{padding:28px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px 56px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:14px;color:var(--muted);margin-bottom:18px}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(44px,8vw,104px);line-height:1.05;letter-spacing:1px;white-space:normal}
+.hero .road{width:min(360px,70%);margin:20px 0 24px}
+.slogan{font-size:clamp(22px,3.2vw,30px);font-weight:700;color:var(--accent);margin-bottom:14px}
+.lead{color:var(--text);max-width:34em}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:8px;border:2px solid var(--accent);min-height:44px}
+.btn.solid{background:var(--accent);color:#141417}
+.btn.solid:hover{background:#ff9459;border-color:#ff9459}
+.btn.ghost:hover{background:rgba(255,122,47,.14)}
+
+/* viewfinder frame */
+.frame{position:relative;padding:14px}
+.frame::before,.frame::after{content:"";position:absolute;width:44px;height:44px;border:0 solid var(--text);pointer-events:none}
+.frame::before{top:0;left:0;border-top-width:5px;border-left-width:5px;border-top-left-radius:6px}
+.frame::after{bottom:0;right:0;border-bottom-width:5px;border-right-width:5px;border-bottom-right-radius:6px}
+.frame img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.frame small{display:block;margin-top:10px;color:var(--muted);font-size:14px}
+
+section{padding:72px 0;border-top:1px solid var(--line)}
+.sec-head{display:flex;flex-direction:column;gap:10px;margin-bottom:36px;max-width:36em}
+.sec-head p{color:var(--muted)}
+
+/* about */
+.about{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:28px}
+.card h3{font-size:22px;font-weight:700;margin-bottom:14px}
+.card ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.card li{padding-left:18px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.8em;width:8px;height:3px;background:var(--accent);border-radius:2px}
+.card p+p{margin-top:10px}
+
+/* gear */
+.gear{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.gear div{padding:20px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.gear dt{font-size:14px;color:var(--muted);margin-bottom:2px}
+.gear dd{margin:0;font-weight:700}
+
+/* gallery */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.shot{all:unset;display:block;cursor:zoom-in;position:relative;border-radius:8px;overflow:hidden;background:var(--panel)}
+.shot:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.shot img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .35s}
+.shot:hover img{transform:scale(1.04)}
+.shot span{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;font-size:14px;font-weight:500;background:linear-gradient(transparent,rgba(10,10,12,.88))}
+.lightbox{position:fixed;inset:0;z-index:20;background:rgba(8,8,10,.94);display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px}
+.lightbox.open{display:flex}
+.lightbox img{max-height:78vh;max-width:100%;border-radius:6px}
+.lightbox p{color:var(--text);font-weight:500}
+.lightbox button{position:absolute;top:14px;right:14px;min-width:44px;min-height:44px;border:2px solid var(--text);background:transparent;color:var(--text);border-radius:8px;font:inherit;font-weight:700;cursor:pointer;padding:0 14px}
+.lightbox button:hover{border-color:var(--accent);color:var(--accent)}
+.lightbox .nav{top:50%;transform:translateY(-50%);right:auto;left:14px;background:rgba(8,8,10,.6)}
+.lightbox .nav.next{left:auto;right:14px}
+.lightbox img{cursor:pointer}
+
+/* videos */
+.videos{display:flex;flex-wrap:wrap;gap:28px}
+.videos figure{margin:0;width:min(100%,300px)}
+.videos video{width:100%;aspect-ratio:9/16;background:#000;border-radius:10px;border:1px solid var(--line)}
+.videos figure.wide{width:min(100%,560px)}
+.videos .yt{position:relative;display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#000}
+.videos .yt img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.videos .yt .play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(20,20,23,.72);border:3px solid var(--text)}
+.videos .yt .play::after{content:"";position:absolute;left:25px;top:18px;border-left:20px solid var(--text);border-top:12px solid transparent;border-bottom:12px solid transparent}
+.videos .yt:hover .play{background:var(--accent);border-color:var(--accent)}
+.videos figcaption{margin-top:12px;font-weight:700}
+.videos figcaption span{display:block;color:var(--muted);font-weight:400;font-size:15px}
+
+/* posts */
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.post{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.post .cat{font-size:14px;color:var(--accent);font-weight:700}
+.post h3{font-size:20px;line-height:1.45;font-weight:700}
+.post p{color:var(--muted);font-size:16px}
+.post .go{margin-top:auto;font-size:15px;font-weight:700;color:var(--muted)}
+a.go:hover{color:var(--accent)}
+
+/* links */
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.link{display:flex;flex-direction:column;gap:4px;padding:22px;border:1px solid var(--line);border-radius:10px;background:var(--panel);text-decoration:none;min-height:96px}
+.link b{font-size:19px}
+.link span{color:var(--muted);font-size:15px}
+a.link:hover{border-color:var(--accent)}
+a.link:hover b{color:var(--accent)}
+.link.off{opacity:.62;border-style:dashed}
+
+footer{padding:40px 0 56px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-direction:column;gap:18px}
+footer p{color:var(--muted);font-size:15px}
+
+
+[hidden]{display:none!important}
+
+/* car list (접히는 목록) */
+.carlist{display:flex;flex-direction:column;gap:12px}
+.car{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.car[open]{border-color:var(--accent)}
+.car summary{display:grid;grid-template-columns:120px minmax(0,1fr) 28px;gap:16px;align-items:center;padding:12px 16px 12px 12px;cursor:pointer;list-style:none;min-height:44px}
+.car summary::-webkit-details-marker{display:none}
+.car summary:hover .car-title b{color:var(--accent)}
+.car-thumb{width:120px;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
+.car-title{display:flex;flex-direction:column;gap:4px;min-width:0}
+.car-title b{font-size:19px;line-height:1.35}
+.car-title span{color:var(--muted);font-size:15px}
+.car-chev{width:12px;height:12px;border-right:3px solid var(--muted);border-bottom:3px solid var(--muted);transform:rotate(45deg);justify-self:center;transition:transform .2s}
+.car[open] .car-chev{transform:rotate(-135deg);border-color:var(--accent)}
+.car-body{padding:8px 16px 24px;border-top:1px solid var(--line)}
+.car-body .carbox{margin-top:16px}
+@media (max-width:560px){.car summary{grid-template-columns:88px minmax(0,1fr) 20px;gap:12px}.car-thumb{width:88px}.car-title b{font-size:17px}}
+/* car */
+.carbox{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px 40px;align-items:start;margin-bottom:32px}
+@media (max-width:820px){.carbox{grid-template-columns:minmax(0,1fr)}}
+
+
+@media (max-width:820px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .about{grid-template-columns:minmax(0,1fr)}
+  section{padding:56px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .shot img{transition:none}
+}
+</style>
+<link rel="canonical" href="https://sidonggoni.github.io/">
+<meta property="og:url" content="https://sidonggoni.github.io/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoDealer",
+  "name": "시동 거는 고니 (차팔고니)",
+  "description": "대전 오토월드 중고차 딜러. 성능기록부와 보험이력을 공개하고 실차 확인이 가능합니다.",
+  "url": "https://sidonggoni.github.io/",
+  "telephone": "+82-10-4479-4136",
+  "address": {"@type": "PostalAddress", "streetAddress": "유성대로 510", "addressLocality": "유성구", "addressRegion": "대전광역시", "addressCountry": "KR"},
+  "areaServed": "대전",
+  "sameAs": ["https://link.inpock.co.kr/chapalgoni", "https://pf.kakao.com/_kbiGb"]
+}
+</script></head>
+<body>
+
+<div id="home">
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">시동 거는 고니<small>차팔고니</small></a>
+    <nav aria-label="주요 메뉴">
+      <a href="#car">판매 차량</a>
+      <a href="#video">영상</a>
+      <a href="#blog">블로그</a>
+      <a href="#about">고니 일상</a>
+      <a href="#links">SNS</a>
+      <a href="#contact">오시는 길</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="tag">대전 오토월드 중고차 딜러 차팔고니</span>
+        <h1>시동 거는 고니</h1>
+        <div class="road" aria-hidden="true"></div>
+        <p class="slogan">중고차, 기록부 그대로 보여 드려요</p>
+        <p class="lead">대전 오토월드에서 중고차를 파는 딜러예요. 성능기록부와 보험이력을 숨기지 않고, 쉬는 날의 맛집·여행·캠핑 기록도 함께 남겨요.</p>
+        <ul class="proof">
+          <li>성능기록부·보험이력 공개</li>
+          <li>번호판 가린 실차 사진·영상</li>
+          <li>오토월드에서 실차 확인</li>
+        </ul>
+        <div class="actions">
+          <a class="btn solid" href="https://pf.kakao.com/_kbiGb/chat" target="_blank" rel="noopener">카톡 문의</a>
+          <a class="btn ghost" href="tel:01044794136">전화 010-4479-4136</a>
+        </div>
+        <p class="howto">차 문의는 카카오톡에서 <b>차팔고니</b> 검색</p>
+      </div>
+      <figure class="frame" style="margin:0">
+        <img src="k7_01.jpg" alt="쥐색 기아 올 뉴 K7 하이브리드 정면">
+        <small>판매 중 · 기아 올 뉴 K7 하이브리드 (18년 4월식)</small>
+      </figure>
+    </div>
+  </div>
+
+  <nav class="start" aria-label="처음 오신 분께">
+    <div class="wrap">
+      <a href="#car"><b><small>중고차 사려는 분</small>판매 중인 차량</b><span>사진, 영상, 성능기록부와 보험이력을 펼쳐 봐요.</span></a>
+      <a href="#video" data-go="car"><b><small>중고차 공부하는 분</small>중고차 이야기</b><span>성능기록부 읽는 법, 연장보증, 전기차 점검 포인트예요.</span></a>
+      <a href="#video" data-go="daily"><b><small>놀러 온 분</small>고니 일상</b><span>대전 맛집, 부산·나트랑 여행, 캠핑, 골프 기록이에요.</span></a>
+    </div>
+  </nav>
+
+  <section id="car">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>판매 중인 차량</h2>
+        <p>차를 누르면 영상과 사진이 펼쳐져요. 대전 오토월드에서 실차로 확인하실 수 있고, 번호판은 가려서 올렸어요. <a href="https://www.djauto.co.kr/partner/partner.html?s_id=aw22119&amp;dealerId=idjooa1" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700">오토월드 매물 전체 보기</a></p>
+      </div>
+      <div class="carlist">
+
+        <details class="car" id="car-rexton5848" open>
+          <summary>
+            <img class="car-thumb" src="rexton5848_01.jpg" alt="더 뉴 렉스턴 스포츠 앞 옆모습">
+            <span class="car-title"><b>더 뉴 렉스턴 스포츠 디젤 2.2 4WD 프레스티지</b><span>2022년 5월식 · 14만km대 · 디젤 · 1천만원대 중반</span></span>
+            <span class="car-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="car-body">
+            <div class="carbox">
+              <div class="videos">
+                <figure>
+                  <a class="yt" href="https://youtube.com/shorts/7U_9azzd4BU" target="_blank" rel="noopener"><img src="rexton5848_01.jpg" alt="렉스턴 스포츠 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+                  <figcaption>렉스턴 스포츠 4WD 22년 5월식<span>AI 음성을 사용했습니다. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+                </figure>
+              </div>
+              <div>
+                <dl class="gear" style="margin:0">
+                  <div><dt>연식</dt><dd>2022년 5월식</dd></div>
+                  <div><dt>주행거리</dt><dd>14만km대</dd></div>
+                  <div><dt>연료</dt><dd>디젤 2.2 (오토, 4WD)</dd></div>
+                  <div><dt>성능점검</dt><dd>사고이력 없음, 단순수리 없음, 교환·판금 표시 없음</dd></div>
+                  <div><dt>구조변경</dt><dd>픽업덮개 구조변경 등록</dd></div>
+                  <div><dt>옵션</dt><dd>가죽시트, 운전석 전동시트, 앞·뒤 열선시트, 운전석·동승석 통풍시트, 열선 핸들, 후방카메라, 후방 주차감지, 크루즈 컨트롤, 20인치 휠</dd></div>
+                  <div><dt>위치</dt><dd>대전 유성 오토월드</dd></div>
+                </dl>
+                <div class="actions">
+                  <a class="btn solid" href="https://pf.kakao.com/_kbiGb/chat" target="_blank" rel="noopener">카톡 문의</a>
+                  <a class="btn ghost" href="https://fem.encar.com/cars/detail/43157943" target="_blank" rel="noopener">엔카에서 보기</a>
+                </div>
+              </div>
+            </div>
+            <div class="grid">
+              <button class="shot" type="button" data-src="rexton5848_01.jpg" data-cap="앞 옆"><img src="rexton5848_01.jpg" alt="렉스턴 스포츠 앞 옆" loading="lazy"><span>앞 옆</span></button>
+              <button class="shot" type="button" data-src="rexton5848_02.jpg" data-cap="정면"><img src="rexton5848_02.jpg" alt="렉스턴 스포츠 정면" loading="lazy"><span>정면</span></button>
+              <button class="shot" type="button" data-src="rexton5848_03.jpg" data-cap="뒷모습"><img src="rexton5848_03.jpg" alt="렉스턴 스포츠 뒷모습" loading="lazy"><span>뒷모습</span></button>
+              <button class="shot" type="button" data-src="rexton5848_04.jpg" data-cap="실내"><img src="rexton5848_04.jpg" alt="렉스턴 스포츠 실내" loading="lazy"><span>실내</span></button>
+              <button class="shot" type="button" data-src="rexton5848_05.jpg" data-cap="운전석"><img src="rexton5848_05.jpg" alt="렉스턴 스포츠 운전석" loading="lazy"><span>운전석</span></button>
+              <button class="shot" type="button" data-src="rexton5848_06.jpg" data-cap="뒷좌석"><img src="rexton5848_06.jpg" alt="렉스턴 스포츠 뒷좌석" loading="lazy"><span>뒷좌석</span></button>
+              <button class="shot" type="button" data-src="rexton5848_07.jpg" data-cap="휠"><img src="rexton5848_07.jpg" alt="렉스턴 스포츠 휠" loading="lazy"><span>휠</span></button>
+              <button class="shot" type="button" data-src="rexton5848_08.jpg" data-cap="적재함"><img src="rexton5848_08.jpg" alt="렉스턴 스포츠 적재함" loading="lazy"><span>적재함</span></button>
+            </div>
+          </div>
+        </details>
+        <details class="car" id="car-rexton">
+          <summary>
+            <img class="car-thumb" src="rexton_01.jpg" alt="카키색 더 뉴 렉스턴 스포츠 정면">
+            <span class="car-title"><b>더 뉴 렉스턴 스포츠 디젤 2.2 4WD</b><span>2022년 3월식 · 10만km대 · 카키색 · 디젤 · 1천만원대 후반</span></span>
+            <span class="car-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="car-body">
+            <div class="carbox">
+              <div class="videos">
+                <figure>
+                  <a class="yt" href="https://youtube.com/shorts/LofzecS3Zbc" target="_blank" rel="noopener"><img src="rexton_01.jpg" alt="렉스턴 스포츠 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+                  <figcaption>렉스턴 스포츠 4WD 22년 3월식<span>누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+                </figure>
+              </div>
+              <div>
+                <dl class="gear" style="margin:0">
+                  <div><dt>연식</dt><dd>2022년 3월식</dd></div>
+                  <div><dt>주행거리</dt><dd>10만km대</dd></div>
+                  <div><dt>연료</dt><dd>디젤 (2,157cc, 오토, 4WD)</dd></div>
+                  <div><dt>색상</dt><dd>카키색</dd></div>
+                  <div><dt>압류·저당</dt><dd>없음</dd></div>
+                  <div><dt>성능점검</dt><dd>사고이력 없음, 단순수리 없음, 교환·판금 표시 없음, 엔진·변속기 자기진단 양호(오일 누유·냉각수 누수 없음)</dd></div>
+                  <div><dt>옵션</dt><dd>스마트 드라이빙 패키지(사각 차선감지), 브라운 가죽 인테리어 패키지, 차동기어 잠금장치(LD 시스템), 인포콘 내비게이션</dd></div>
+                  <div><dt>위치</dt><dd>대전 유성 오토월드</dd></div>
+                </dl>
+                <div class="actions">
+                  <a class="btn solid" href="https://pf.kakao.com/_kbiGb/chat" target="_blank" rel="noopener">카톡 문의</a>
+                  <a class="btn ghost" href="https://fem.encar.com/cars/detail/43082659" target="_blank" rel="noopener">엔카에서 보기</a>
+                </div>
+              </div>
+            </div>
+            <div class="grid">
+              <button class="shot" type="button" data-src="rexton_01.jpg" data-cap="정면"><img src="rexton_01.jpg" alt="렉스턴 스포츠 정면" loading="lazy"><span>정면</span></button>
+              <button class="shot" type="button" data-src="rexton_02.jpg" data-cap="엔진룸"><img src="rexton_02.jpg" alt="렉스턴 스포츠 엔진룸" loading="lazy"><span>엔진룸</span></button>
+              <button class="shot" type="button" data-src="rexton_03.jpg" data-cap="실내"><img src="rexton_03.jpg" alt="렉스턴 스포츠 실내" loading="lazy"><span>실내</span></button>
+              <button class="shot" type="button" data-src="rexton_04.jpg" data-cap="기어 노브"><img src="rexton_04.jpg" alt="렉스턴 스포츠 기어 노브" loading="lazy"><span>기어 노브</span></button>
+              <button class="shot" type="button" data-src="rexton_05.jpg" data-cap="핸들·계기판"><img src="rexton_05.jpg" alt="렉스턴 스포츠 핸들과 계기판" loading="lazy"><span>핸들·계기판</span></button>
+              <button class="shot" type="button" data-src="rexton_06.jpg" data-cap="뒷좌석"><img src="rexton_06.jpg" alt="렉스턴 스포츠 뒷좌석" loading="lazy"><span>뒷좌석</span></button>
+              <button class="shot" type="button" data-src="rexton_07.jpg" data-cap="휠·타이어"><img src="rexton_07.jpg" alt="렉스턴 스포츠 휠과 타이어" loading="lazy"><span>휠·타이어</span></button>
+            </div>
+          </div>
+        </details>
+        <details class="car" id="car-k7">
+          <summary>
+            <img class="car-thumb" src="k7_01.jpg" alt="쥐색 기아 올 뉴 K7 하이브리드 정면">
+            <span class="car-title"><b>기아 올 뉴 K7 하이브리드 노블레스 스페셜</b><span>2018년 4월식 · 약 187,000km · 쥐색 · 하이브리드 · 9백만원대 후반</span></span>
+            <span class="car-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="car-body">
+            <div class="carbox">
+              <div class="videos">
+        <figure data-cat="daily">
+          <a class="yt" href="https://youtube.com/shorts/xVCxWuu1hnQ" target="_blank" rel="noopener"><img src="jungang_soondae_short.jpg" alt="대전 중앙시장 거북이순대 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>중앙시장 거북이순대, 오돌뼈 서비스<span>머릿고기와 순대를 먹고 오돌뼈 부위를 더 부탁드렸더니 할머니께서 서비스로 주셨어요. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="daily">
+          <a class="yt" href="https://youtube.com/shorts/Vq9-g3Qrr34" target="_blank" rel="noopener"><img src="talchak_short.jpg" alt="12월 감사 번호판 탈착불가 스티커 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>12월 감사, 번호판 탈착불가 스티커<span>상품 차량 앞번호판은 관리센터에 반납하고, 떼어지지 않는 번호판에는 '탈착불가' 스티커를 붙입니다. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+                <figure>
+                  <a class="yt" href="https://youtube.com/shorts/cn65OT_yYf0" target="_blank" rel="noopener"><img src="k7_01.jpg" alt="K7 하이브리드 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+                  <figcaption>K7 하이브리드 2018년식<span>누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+                </figure>
+              </div>
+              <div>
+                <dl class="gear" style="margin:0">
+                  <div><dt>연식</dt><dd>2018년 4월식</dd></div>
+                  <div><dt>주행거리</dt><dd>약 187,000km</dd></div>
+                  <div><dt>연료</dt><dd>하이브리드 (2,359cc, 오토)</dd></div>
+                  <div><dt>색상</dt><dd>쥐색</dd></div>
+                  <div><dt>압류·저당</dt><dd>없음</dd></div>
+                  <div><dt>성능점검</dt><dd>조수석 앞 펜더·앞문 교환, 보험이력 2건(내차 피해 1회, 타차 가해 1회)</dd></div>
+                  <div><dt>옵션</dt><dd>앞좌석 통풍·열선, 뒷좌석 열선, 운전석 메모리 시트, 파워 전동 트렁크, 후방 카메라, 전자식 파킹브레이크, 하이패스, 크루즈 컨트롤, 내비게이션</dd></div>
+                  <div><dt>위치</dt><dd>대전 유성 오토월드</dd></div>
+                </dl>
+                <div class="actions">
+                  <a class="btn solid" href="https://pf.kakao.com/_kbiGb/chat" target="_blank" rel="noopener">카톡 문의</a>
+                  <a class="btn ghost" href="https://fem.encar.com/cars/detail/42742532" target="_blank" rel="noopener">엔카에서 보기</a>
+                  <a class="btn ghost" href="https://blog.naver.com/idjooa/224511052353" target="_blank" rel="noopener">블로그에서 보기</a>
+                </div>
+              </div>
+            </div>
+            <div class="grid">
+              <button class="shot" type="button" data-src="k7_01.jpg" data-cap="정면"><img src="k7_01.jpg" alt="K7 하이브리드 정면" loading="lazy"><span>정면</span></button>
+              <button class="shot" type="button" data-src="k7_02.jpg" data-cap="측면"><img src="k7_02.jpg" alt="K7 하이브리드 측면" loading="lazy"><span>측면</span></button>
+              <button class="shot" type="button" data-src="k7_03.jpg" data-cap="후면"><img src="k7_03.jpg" alt="K7 하이브리드 후면" loading="lazy"><span>후면</span></button>
+              <button class="shot" type="button" data-src="k7_04.jpg" data-cap="실내"><img src="k7_04.jpg" alt="K7 하이브리드 실내" loading="lazy"><span>실내</span></button>
+              <button class="shot" type="button" data-src="k7_05.jpg" data-cap="앞좌석"><img src="k7_05.jpg" alt="K7 하이브리드 앞좌석" loading="lazy"><span>앞좌석</span></button>
+              <button class="shot" type="button" data-src="k7_06.jpg" data-cap="시트 조작부"><img src="k7_06.jpg" alt="K7 하이브리드 시트 조작부" loading="lazy"><span>시트 조작부</span></button>
+              <button class="shot" type="button" data-src="k7_07.jpg" data-cap="계기판"><img src="k7_07.jpg" alt="K7 하이브리드 계기판" loading="lazy"><span>계기판</span></button>
+            </div>
+          </div>
+        </details>
+
+        <details class="car" id="car-niro">
+          <summary>
+            <img class="car-thumb" src="niro_02.jpg" alt="흰색 기아 니로 EV 정면">
+            <span class="car-title"><b>기아 디 올 뉴 니로 EV 에어</b><span>2023년식 · 14만 5천km대 · 흰색 · 전기 · 1천만원대 후반</span></span>
+            <span class="car-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="car-body">
+            <div class="carbox">
+              <div class="videos">
+                
+              </div>
+              <div>
+                <dl class="gear" style="margin:0">
+                  <div><dt>연식</dt><dd>2023년식</dd></div>
+                  <div><dt>주행거리</dt><dd>약 14만 5천km</dd></div>
+                  <div><dt>연료</dt><dd>전기</dd></div>
+                  <div><dt>색상</dt><dd>흰색</dd></div>
+                  <div><dt>용도 이력</dt><dd>법인 렌트</dd></div>
+                  <div><dt>보험이력</dt><dd>내차피해 1건, 타차가해 2건</dd></div>
+                  <div><dt>성능점검</dt><dd>교환 2곳, 판금 2곳(리어패널 포함), 성능기록부 그대로 보여 드려요</dd></div>
+                  <div><dt>옵션</dt><dd>앞좌석 열선·통풍시트, 열선핸들, 스마트 크루즈, 차선 유지 보조, 오토홀드, 내비게이션, 스마트키</dd></div>
+                  <div><dt>위치</dt><dd>대전 오토월드 하나모터스 2층 221호</dd></div>
+                </dl>
+                <div class="actions">
+                  <a class="btn solid" href="https://pf.kakao.com/_kbiGb/chat" target="_blank" rel="noopener">카톡 문의</a>
+          <a class="btn ghost" href="tel:01044794136">전화하기</a>
+                  <a class="btn ghost" href="https://fem.encar.com/cars/detail/43012322" target="_blank" rel="noopener">엔카에서 보기</a>
+                  <a class="btn ghost" href="https://blog.naver.com/idjooa/224507121544" target="_blank" rel="noopener">블로그 글 읽기</a>
+                </div>
+              </div>
+            </div>
+            <div class="grid">
+              <button class="shot" type="button" data-src="niro_02.jpg" data-cap="정면"><img src="niro_02.jpg" alt="니로 EV 정면" loading="lazy"><span>정면</span></button>
+              <button class="shot" type="button" data-src="niro_01.jpg" data-cap="앞 측면"><img src="niro_01.jpg" alt="니로 EV 앞 측면" loading="lazy"><span>앞 측면</span></button>
+              <button class="shot" type="button" data-src="niro_03.jpg" data-cap="반대쪽 앞 측면"><img src="niro_03.jpg" alt="니로 EV 반대쪽 앞 측면" loading="lazy"><span>반대쪽 앞 측면</span></button>
+              <button class="shot" type="button" data-src="niro_04.jpg" data-cap="뒤 측면"><img src="niro_04.jpg" alt="니로 EV 뒤 측면" loading="lazy"><span>뒤 측면</span></button>
+              <button class="shot" type="button" data-src="niro_05.jpg" data-cap="후면"><img src="niro_05.jpg" alt="니로 EV 후면" loading="lazy"><span>후면</span></button>
+              <button class="shot" type="button" data-src="niro_06.jpg" data-cap="실내"><img src="niro_06.jpg" alt="니로 EV 실내" loading="lazy"><span>실내</span></button>
+              <button class="shot" type="button" data-src="niro_07.jpg" data-cap="계기판"><img src="niro_07.jpg" alt="니로 EV 계기판" loading="lazy"><span>계기판</span></button>
+              <button class="shot" type="button" data-src="niro_08.jpg" data-cap="내비게이션"><img src="niro_08.jpg" alt="니로 EV 내비게이션" loading="lazy"><span>내비게이션</span></button>
+              <button class="shot" type="button" data-src="niro_09.jpg" data-cap="기어와 오토홀드"><img src="niro_09.jpg" alt="니로 EV 기어와 오토홀드" loading="lazy"><span>기어와 오토홀드</span></button>
+              <button class="shot" type="button" data-src="niro_10.jpg" data-cap="핸들 버튼"><img src="niro_10.jpg" alt="니로 EV 핸들 버튼" loading="lazy"><span>핸들 버튼</span></button>
+              <button class="shot" type="button" data-src="niro_11.jpg" data-cap="앞좌석"><img src="niro_11.jpg" alt="니로 EV 앞좌석" loading="lazy"><span>앞좌석</span></button>
+              <button class="shot" type="button" data-src="niro_12.jpg" data-cap="뒷좌석"><img src="niro_12.jpg" alt="니로 EV 뒷좌석" loading="lazy"><span>뒷좌석</span></button>
+              <button class="shot" type="button" data-src="niro_13.jpg" data-cap="트렁크"><img src="niro_13.jpg" alt="니로 EV 트렁크" loading="lazy"><span>트렁크</span></button>
+              <button class="shot" type="button" data-src="niro_14.jpg" data-cap="앞 트렁크"><img src="niro_14.jpg" alt="니로 EV 앞 트렁크" loading="lazy"><span>앞 트렁크</span></button>
+              <button class="shot" type="button" data-src="niro_15.jpg" data-cap="휠과 타이어"><img src="niro_15.jpg" alt="니로 EV 휠과 타이어" loading="lazy"><span>휠과 타이어</span></button>
+              <button class="shot" type="button" data-src="niro_16.jpg" data-cap="스마트키"><img src="niro_16.jpg" alt="니로 EV 스마트키" loading="lazy"><span>스마트키</span></button>
+            </div>
+          </div>
+        </details>
+
+        <details class="car" id="car-santafe">
+          <summary>
+            <img class="car-thumb" src="santafe_01.jpg" alt="싼타페 DM 정면">
+            <span class="car-title"><b>현대 싼타페 DM 디젤 2.0 2WD 익스클루시브 스페셜</b><span>2015년형 · 30만km대 · 디젤 · 4백만원대 중반</span></span>
+            <span class="car-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="car-body">
+            <div class="carbox">
+              <div class="videos">
+                
+                
+              </div>
+              <div>
+                <dl class="gear" style="margin:0">
+                  <div><dt>연식</dt><dd>2015년형 (2014년 4월 최초등록)</dd></div>
+                  <div><dt>주행거리</dt><dd>30만km대 (성능점검 308,078km)</dd></div>
+                  <div><dt>연료</dt><dd>디젤 2.0, 2WD</dd></div>
+                  <div><dt>엔카진단</dt><dd>프레임 정상, 외부패널 정상</dd></div>
+                  <div><dt>보험이력</dt><dd>내차피해 5회, 타차가해 2회, 전손·침수·도난 없음, 소유자 변경 4회</dd></div>
+                  <div><dt>옵션</dt><dd>가죽·전동·메모리·통풍시트, 앞뒤 열선시트, 열선핸들, 크루즈컨트롤, 후방카메라, 전후방 감지센서, 풀오토에어컨, 내비게이션, 스마트키, 하이패스</dd></div>
+                  <div><dt>위치</dt><dd>대전 오토월드 하나모터스 2층 221호</dd></div>
+                </dl>
+                <div class="actions">
+                  <a class="btn solid" href="https://pf.kakao.com/_kbiGb/chat" target="_blank" rel="noopener">카톡 문의</a>
+          <a class="btn ghost" href="tel:01044794136">전화하기</a>
+                  <a class="btn ghost" href="https://fem.encar.com/cars/detail/43276390" target="_blank" rel="noopener">엔카에서 보기</a>
+                </div>
+              </div>
+            </div>
+            <div class="grid">
+              <button class="shot" type="button" data-src="santafe_01.jpg" data-cap="정면"><img src="santafe_01.jpg" alt="싼타페 DM 정면" loading="lazy"><span>정면</span></button>
+              <button class="shot" type="button" data-src="santafe_02.jpg" data-cap="앞 측면"><img src="santafe_02.jpg" alt="싼타페 DM 앞 측면" loading="lazy"><span>앞 측면</span></button>
+              <button class="shot" type="button" data-src="santafe_03.jpg" data-cap="반대쪽 앞 측면"><img src="santafe_03.jpg" alt="싼타페 DM 반대쪽 앞 측면" loading="lazy"><span>반대쪽 앞 측면</span></button>
+              <button class="shot" type="button" data-src="santafe_04.jpg" data-cap="뒤 측면"><img src="santafe_04.jpg" alt="싼타페 DM 뒤 측면" loading="lazy"><span>뒤 측면</span></button>
+              <button class="shot" type="button" data-src="santafe_05.jpg" data-cap="후면"><img src="santafe_05.jpg" alt="싼타페 DM 후면" loading="lazy"><span>후면</span></button>
+              <button class="shot" type="button" data-src="santafe_06.jpg" data-cap="반대쪽 뒤 측면"><img src="santafe_06.jpg" alt="싼타페 DM 반대쪽 뒤 측면" loading="lazy"><span>반대쪽 뒤 측면</span></button>
+              <button class="shot" type="button" data-src="santafe_07.jpg" data-cap="계기판"><img src="santafe_07.jpg" alt="싼타페 DM 계기판" loading="lazy"><span>계기판</span></button>
+              <button class="shot" type="button" data-src="santafe_08.jpg" data-cap="엔진룸"><img src="santafe_08.jpg" alt="싼타페 DM 엔진룸" loading="lazy"><span>엔진룸</span></button>
+              <button class="shot" type="button" data-src="santafe_09.jpg" data-cap="실내 전체"><img src="santafe_09.jpg" alt="싼타페 DM 실내 전체" loading="lazy"><span>실내 전체</span></button>
+              <button class="shot" type="button" data-src="santafe_10.jpg" data-cap="앞좌석"><img src="santafe_10.jpg" alt="싼타페 DM 앞좌석" loading="lazy"><span>앞좌석</span></button>
+              <button class="shot" type="button" data-src="santafe_11.jpg" data-cap="뒷좌석"><img src="santafe_11.jpg" alt="싼타페 DM 뒷좌석" loading="lazy"><span>뒷좌석</span></button>
+              <button class="shot" type="button" data-src="santafe_12.jpg" data-cap="트렁크"><img src="santafe_12.jpg" alt="싼타페 DM 트렁크" loading="lazy"><span>트렁크</span></button>
+              <button class="shot" type="button" data-src="santafe_13.jpg" data-cap="후방카메라 화면"><img src="santafe_13.jpg" alt="싼타페 DM 후방카메라 화면" loading="lazy"><span>후방카메라 화면</span></button>
+              <button class="shot" type="button" data-src="santafe_14.jpg" data-cap="내비게이션"><img src="santafe_14.jpg" alt="싼타페 DM 내비게이션" loading="lazy"><span>내비게이션</span></button>
+              <button class="shot" type="button" data-src="santafe_15.jpg" data-cap="공조 조작부"><img src="santafe_15.jpg" alt="싼타페 DM 공조 조작부" loading="lazy"><span>공조 조작부</span></button>
+              <button class="shot" type="button" data-src="santafe_16.jpg" data-cap="휠과 타이어"><img src="santafe_16.jpg" alt="싼타페 DM 휠과 타이어" loading="lazy"><span>휠과 타이어</span></button>
+            </div>
+          </div>
+        </details>
+        <details class="car" id="car-ev6">
+          <summary>
+            <img class="car-thumb" src="ev6_front.jpg" alt="흰색 기아 EV6 정면">
+            <span class="car-title"><b>기아 EV6 롱레인지 2WD 어스</b><span>2022년 4월식 · 11만km대 · 흰색 · 전기 · 2천만원대 후반</span></span>
+            <span class="car-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="car-body">
+            <div class="carbox">
+              <div class="videos">
+                
+              </div>
+              <div>
+                <dl class="gear" style="margin:0">
+                  <div><dt>연식</dt><dd>2022년 4월식</dd></div>
+                  <div><dt>주행거리</dt><dd>11만km대</dd></div>
+                  <div><dt>연료</dt><dd>전기, 후륜 구동(2WD)</dd></div>
+                  <div><dt>배터리</dt><dd>성능지수 94.8%, BMS SoH 97.0%, 완충 450km</dd></div>
+                  <div><dt>보험이력</dt><dd>내차피해·타차가해 없음, 렌트 이력 있음</dd></div>
+                  <div><dt>성능점검</dt><dd>조수석 뒷문 단순교환 1건, 판금·부식 없음, 엔카진단+ 프레임 정상</dd></div>
+                  <div><dt>보증</dt><dd>전기 구동 부품·고전압 배터리 5년 5개월, 42,927km 남음</dd></div>
+                  <div><dt>옵션</dt><dd>가죽·전동·열선·메모리·통풍시트, 열선핸들, 어라운드뷰, 크루즈 컨트롤, 전동 파워트렁크, 스마트키, 내비게이션</dd></div>
+                  <div><dt>위치</dt><dd>대전 오토월드 하나모터스 2층 221호</dd></div>
+                </dl>
+                <div class="actions">
+                  <a class="btn solid" href="https://pf.kakao.com/_kbiGb/chat" target="_blank" rel="noopener">카톡 문의</a>
+          <a class="btn ghost" href="tel:01044794136">전화하기</a>
+                  <a class="btn ghost" href="https://www.djauto.co.kr/partner/partner.html?s_id=aw22119&amp;dealerId=idjooa1" target="_blank" rel="noopener">차팔고니 매물 보기</a>
+                  <a class="btn ghost" href="https://blog.naver.com/idjooa/224488776794" target="_blank" rel="noopener">블로그 글 읽기</a>
+                </div>
+              </div>
+            </div>
+            <div class="grid">
+              <button class="shot" type="button" data-src="ev6_front.jpg" data-cap="정면"><img src="ev6_front.jpg" alt="EV6 정면" loading="lazy"><span>정면</span></button>
+              <button class="shot" type="button" data-src="ev6_front_side.jpg" data-cap="앞 측면"><img src="ev6_front_side.jpg" alt="EV6 앞 측면" loading="lazy"><span>앞 측면</span></button>
+              <button class="shot" type="button" data-src="ev6_front_side2.jpg" data-cap="반대쪽 앞 측면"><img src="ev6_front_side2.jpg" alt="EV6 반대쪽 앞 측면" loading="lazy"><span>반대쪽 앞 측면</span></button>
+              <button class="shot" type="button" data-src="ev6_rear_side.jpg" data-cap="뒤 측면"><img src="ev6_rear_side.jpg" alt="EV6 뒤 측면" loading="lazy"><span>뒤 측면</span></button>
+              <button class="shot" type="button" data-src="ev6_rear.jpg" data-cap="후면"><img src="ev6_rear.jpg" alt="EV6 후면" loading="lazy"><span>후면</span></button>
+              <button class="shot" type="button" data-src="ev6_rear_side2.jpg" data-cap="반대쪽 뒤 측면"><img src="ev6_rear_side2.jpg" alt="EV6 반대쪽 뒤 측면" loading="lazy"><span>반대쪽 뒤 측면</span></button>
+              <button class="shot" type="button" data-src="ev6_cabin.jpg" data-cap="실내 전체"><img src="ev6_cabin.jpg" alt="EV6 실내 전체" loading="lazy"><span>실내 전체</span></button>
+              <button class="shot" type="button" data-src="ev6_cluster.jpg" data-cap="계기판"><img src="ev6_cluster.jpg" alt="EV6 계기판" loading="lazy"><span>계기판</span></button>
+              <button class="shot" type="button" data-src="ev6_seat.jpg" data-cap="운전석 시트"><img src="ev6_seat.jpg" alt="EV6 운전석 시트" loading="lazy"><span>운전석 시트</span></button>
+              <button class="shot" type="button" data-src="ev6_front_seat.jpg" data-cap="앞좌석"><img src="ev6_front_seat.jpg" alt="EV6 앞좌석" loading="lazy"><span>앞좌석</span></button>
+              <button class="shot" type="button" data-src="ev6_camera.jpg" data-cap="어라운드뷰 화면"><img src="ev6_camera.jpg" alt="EV6 어라운드뷰 화면" loading="lazy"><span>어라운드뷰 화면</span></button>
+              <button class="shot" type="button" data-src="ev6_navi.jpg" data-cap="내비게이션 화면"><img src="ev6_navi.jpg" alt="EV6 내비게이션 화면" loading="lazy"><span>내비게이션 화면</span></button>
+              <button class="shot" type="button" data-src="ev6_key.jpg" data-cap="스마트키와 기어"><img src="ev6_key.jpg" alt="EV6 스마트키와 기어" loading="lazy"><span>스마트키와 기어</span></button>
+              <button class="shot" type="button" data-src="ev6_trunk.jpg" data-cap="트렁크"><img src="ev6_trunk.jpg" alt="EV6 트렁크" loading="lazy"><span>트렁크</span></button>
+              <button class="shot" type="button" data-src="ev6_motor.jpg" data-cap="모터룸"><img src="ev6_motor.jpg" alt="EV6 모터룸" loading="lazy"><span>모터룸</span></button>
+              <button class="shot" type="button" data-src="ev6_wheel.jpg" data-cap="휠과 타이어"><img src="ev6_wheel.jpg" alt="EV6 휠과 타이어" loading="lazy"><span>휠과 타이어</span></button>
+            </div>
+          </div>
+        </details>
+        <details class="car" id="car-ioniq5">
+          <summary>
+            <img class="car-thumb" src="ioniq5_front.jpg" alt="진회색 아이오닉5 정면">
+            <span class="car-title"><b>현대 아이오닉5 롱레인지 AWD 익스클루시브</b><span>2023년 6월식 · 6만km대 · 진회색 · 전기 · 2천만원대 후반</span></span>
+            <span class="car-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="car-body">
+            <div class="carbox">
+              <div class="videos">
+                
+              </div>
+              <div>
+                <dl class="gear" style="margin:0">
+                  <div><dt>연식</dt><dd>2023년 6월식</dd></div>
+                  <div><dt>주행거리</dt><dd>6만km대</dd></div>
+                  <div><dt>연료</dt><dd>전기, 4륜 구동(AWD)</dd></div>
+                  <div><dt>배터리</dt><dd>성능지수 95.4%, BMS SoH 97.2%, 완충 436km</dd></div>
+                  <div><dt>보험이력</dt><dd>내차피해·타차가해 없음, 렌트 이력 있음</dd></div>
+                  <div><dt>성능점검</dt><dd>교환·판금·부식 없음, 엔카진단+ 무사고</dd></div>
+                  <div><dt>보증</dt><dd>전기 구동 부품·고전압 배터리 6년 7개월, 93,797km 남음</dd></div>
+                  <div><dt>옵션</dt><dd>가죽·열선·통풍시트, 스마트키, 내비게이션, LED 헤드램프, 후방카메라, 주차감지센서, V2L</dd></div>
+                  <div><dt>위치</dt><dd>대전 오토월드 하나모터스 2층 221호</dd></div>
+                </dl>
+                <div class="actions">
+                  <a class="btn solid" href="https://pf.kakao.com/_kbiGb/chat" target="_blank" rel="noopener">카톡 문의</a>
+          <a class="btn ghost" href="tel:01044794136">전화하기</a>
+                  <a class="btn ghost" href="https://www.djauto.co.kr/partner/partner.html?s_id=aw22119&amp;dealerId=idjooa1" target="_blank" rel="noopener">차팔고니 매물 보기</a>
+                </div>
+              </div>
+            </div>
+            <div class="grid">
+              <button class="shot" type="button" data-src="ioniq5_front.jpg" data-cap="정면"><img src="ioniq5_front.jpg" alt="아이오닉5 정면" loading="lazy"><span>정면</span></button>
+              <button class="shot" type="button" data-src="ioniq5_front_side.jpg" data-cap="앞 측면"><img src="ioniq5_front_side.jpg" alt="아이오닉5 앞 측면" loading="lazy"><span>앞 측면</span></button>
+              <button class="shot" type="button" data-src="ioniq5_front_side2.jpg" data-cap="반대쪽 앞 측면"><img src="ioniq5_front_side2.jpg" alt="아이오닉5 반대쪽 앞 측면" loading="lazy"><span>반대쪽 앞 측면</span></button>
+              <button class="shot" type="button" data-src="ioniq5_rear_side.jpg" data-cap="뒤 측면"><img src="ioniq5_rear_side.jpg" alt="아이오닉5 뒤 측면" loading="lazy"><span>뒤 측면</span></button>
+              <button class="shot" type="button" data-src="ioniq5_rear.jpg" data-cap="후면"><img src="ioniq5_rear.jpg" alt="아이오닉5 후면" loading="lazy"><span>후면</span></button>
+              <button class="shot" type="button" data-src="ioniq5_cabin.jpg" data-cap="실내 전체"><img src="ioniq5_cabin.jpg" alt="아이오닉5 실내 전체" loading="lazy"><span>실내 전체</span></button>
+              <button class="shot" type="button" data-src="ioniq5_driver.jpg" data-cap="운전석"><img src="ioniq5_driver.jpg" alt="아이오닉5 운전석" loading="lazy"><span>운전석</span></button>
+              <button class="shot" type="button" data-src="ioniq5_seat.jpg" data-cap="시트"><img src="ioniq5_seat.jpg" alt="아이오닉5 시트" loading="lazy"><span>시트</span></button>
+              <button class="shot" type="button" data-src="ioniq5_rear_seat.jpg" data-cap="뒷좌석"><img src="ioniq5_rear_seat.jpg" alt="아이오닉5 뒷좌석" loading="lazy"><span>뒷좌석</span></button>
+              <button class="shot" type="button" data-src="ioniq5_cluster.jpg" data-cap="계기판"><img src="ioniq5_cluster.jpg" alt="아이오닉5 계기판" loading="lazy"><span>계기판</span></button>
+              <button class="shot" type="button" data-src="ioniq5_camera.jpg" data-cap="후방카메라 화면"><img src="ioniq5_camera.jpg" alt="아이오닉5 후방카메라 화면" loading="lazy"><span>후방카메라 화면</span></button>
+              <button class="shot" type="button" data-src="ioniq5_vent.jpg" data-cap="열선·통풍 조작 화면"><img src="ioniq5_vent.jpg" alt="아이오닉5 열선·통풍시트 조작 화면" loading="lazy"><span>열선·통풍 조작 화면</span></button>
+              <button class="shot" type="button" data-src="ioniq5_key.jpg" data-cap="스마트키"><img src="ioniq5_key.jpg" alt="아이오닉5 스마트키" loading="lazy"><span>스마트키</span></button>
+              <button class="shot" type="button" data-src="ioniq5_motor.jpg" data-cap="모터룸"><img src="ioniq5_motor.jpg" alt="아이오닉5 모터룸" loading="lazy"><span>모터룸</span></button>
+              <button class="shot" type="button" data-src="ioniq5_wheel.jpg" data-cap="휠과 타이어"><img src="ioniq5_wheel.jpg" alt="아이오닉5 휠과 타이어" loading="lazy"><span>휠과 타이어</span></button>
+            </div>
+          </div>
+        </details>
+
+        <details class="car" id="car-avante">
+          <summary>
+            <img class="car-thumb" src="avante_front.jpg" alt="흰색 아반떼MD 정면">
+            <span class="car-title"><b>현대 아반떼MD M16 GDi 프리미어</b><span>2012년형 · 143,231km · 흰색 · 가솔린 · 3백만원대 중반</span></span>
+            <span class="car-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="car-body">
+            <div class="carbox">
+              <div class="videos">
+                
+              </div>
+              <div>
+                <dl class="gear" style="margin:0">
+                  <div><dt>연식</dt><dd>2012년형 (2011년 5월 최초등록)</dd></div>
+                  <div><dt>주행거리</dt><dd>143,231km</dd></div>
+                  <div><dt>연료</dt><dd>가솔린, 자동변속기</dd></div>
+                  <div><dt>색상</dt><dd>흰색</dd></div>
+                  <div><dt>보험이력</dt><dd>내차피해 3회, 타차가해 1회, 침수·전손 없음</dd></div>
+                  <div><dt>성능점검</dt><dd>교환 2곳, 판금·부식 없음, 엔카진단 프레임 무사고</dd></div>
+                  <div><dt>옵션</dt><dd>가죽시트, 앞뒤 열선, 버튼시동 스마트키, 풀오토 에어컨, 하이패스, 후방카메라</dd></div>
+                  <div><dt>위치</dt><dd>대전 오토월드 하나모터스 2층 221호</dd></div>
+                </dl>
+                <div class="actions">
+                  <a class="btn solid" href="https://pf.kakao.com/_kbiGb/chat" target="_blank" rel="noopener">카톡 문의</a>
+          <a class="btn ghost" href="tel:01044794136">전화하기</a>
+                  <a class="btn ghost" href="https://www.djauto.co.kr/partner/partner.html?s_id=aw22119&amp;dealerId=idjooa1" target="_blank" rel="noopener">차팔고니 매물 보기</a>
+                  <a class="btn ghost" href="https://blog.naver.com/idjooa/224487161245" target="_blank" rel="noopener">블로그 후기 읽기</a>
+                </div>
+              </div>
+            </div>
+            <div class="grid">
+              <button class="shot" type="button" data-src="avante_front.jpg" data-cap="정면"><img src="avante_front.jpg" alt="흰색 아반떼MD 정면" loading="lazy"><span>정면</span></button>
+              <button class="shot" type="button" data-src="avante_front_left.jpg" data-cap="좌측 앞"><img src="avante_front_left.jpg" alt="아반떼MD 좌측 앞" loading="lazy"><span>좌측 앞</span></button>
+              <button class="shot" type="button" data-src="avante_front_right.jpg" data-cap="우측 앞"><img src="avante_front_right.jpg" alt="아반떼MD 우측 앞" loading="lazy"><span>우측 앞</span></button>
+              <button class="shot" type="button" data-src="avante_rear_side.jpg" data-cap="뒤쪽 옆면"><img src="avante_rear_side.jpg" alt="아반떼MD 뒤쪽 옆면" loading="lazy"><span>뒤쪽 옆면</span></button>
+              <button class="shot" type="button" data-src="avante_rear.jpg" data-cap="후면"><img src="avante_rear.jpg" alt="아반떼MD 후면" loading="lazy"><span>후면</span></button>
+              <button class="shot" type="button" data-src="avante_cabin.jpg" data-cap="실내 전체"><img src="avante_cabin.jpg" alt="아반떼MD 실내 전체" loading="lazy"><span>실내 전체</span></button>
+              <button class="shot" type="button" data-src="avante_seat.jpg" data-cap="가죽 시트"><img src="avante_seat.jpg" alt="아반떼MD 운전석 가죽 시트" loading="lazy"><span>가죽 시트</span></button>
+              <button class="shot" type="button" data-src="avante_rear_seat.jpg" data-cap="뒤좌석"><img src="avante_rear_seat.jpg" alt="아반떼MD 뒤좌석" loading="lazy"><span>뒤좌석</span></button>
+              <button class="shot" type="button" data-src="avante_cluster.jpg" data-cap="계기판"><img src="avante_cluster.jpg" alt="아반떼MD 계기판" loading="lazy"><span>계기판</span></button>
+              <button class="shot" type="button" data-src="avante_aircon.jpg" data-cap="풀오토 에어컨"><img src="avante_aircon.jpg" alt="아반떼MD 풀오토 에어컨 패널" loading="lazy"><span>풀오토 에어컨</span></button>
+              <button class="shot" type="button" data-src="avante_camera.jpg" data-cap="후방카메라 화면"><img src="avante_camera.jpg" alt="룸미러에 나오는 후방카메라 화면" loading="lazy"><span>후방카메라 화면</span></button>
+              <button class="shot" type="button" data-src="avante_trunk.jpg" data-cap="트렁크"><img src="avante_trunk.jpg" alt="아반떼MD 트렁크" loading="lazy"><span>트렁크</span></button>
+              <button class="shot" type="button" data-src="avante_engine.jpg" data-cap="엔진룸"><img src="avante_engine.jpg" alt="아반떼MD 엔진룸" loading="lazy"><span>엔진룸</span></button>
+              <button class="shot" type="button" data-src="avante_wheel.jpg" data-cap="휠과 타이어"><img src="avante_wheel.jpg" alt="아반떼MD 휠과 타이어" loading="lazy"><span>휠과 타이어</span></button>
+            </div>
+          </div>
+        </details>
+
+        <details class="car" id="car-benz">
+          <summary>
+            <img class="car-thumb" src="benz_01.jpg" alt="흰색 벤츠 E220d 정면">
+            <span class="car-title"><b>벤츠 E클래스 E220d 4MATIC AMG 라인</b><span>2022년 2월식 · 73,603km · 흰색 · 경유 · 3천만원대 중반</span></span>
+            <span class="car-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="car-body">
+            <div class="carbox">
+              <div class="videos">
+                
+              </div>
+              <div>
+                <dl class="gear" style="margin:0">
+                  <div><dt>연식</dt><dd>2022년 2월식</dd></div>
+                  <div><dt>주행거리</dt><dd>73,603km</dd></div>
+                  <div><dt>연료</dt><dd>경유, 4매틱 사륜구동</dd></div>
+                  <div><dt>색상</dt><dd>흰색</dd></div>
+                  <div><dt>특이사항</dt><dd>1인 신조 차량, 운전석 문 단순교환(사고 이력 아님)</dd></div>
+                  <div><dt>옵션</dt><dd>앰비언트 라이트, 헤드업 디스플레이, 후방 카메라</dd></div>
+                  <div><dt>위치</dt><dd>대전 오토월드 하나모터스 2층 221호</dd></div>
+                </dl>
+                <div class="actions">
+                  <a class="btn solid" href="https://pf.kakao.com/_kbiGb/chat" target="_blank" rel="noopener">카톡 문의</a>
+          <a class="btn ghost" href="tel:01044794136">전화하기</a>
+                  <a class="btn ghost" href="https://www.djauto.co.kr/partner/partner.html?s_id=aw22119&amp;dealerId=idjooa1" target="_blank" rel="noopener">차팔고니 매물 보기</a>
+                </div>
+              </div>
+            </div>
+            <div class="grid">
+              <button class="shot" type="button" data-src="benz_01.jpg" data-cap="정면"><img src="benz_01.jpg" alt="흰색 벤츠 E220d 정면" loading="lazy"><span>정면</span></button>
+              <button class="shot" type="button" data-src="benz_02.jpg" data-cap="앞쪽 비스듬히 1"><img src="benz_02.jpg" alt="벤츠 E220d 앞쪽 비스듬히" loading="lazy"><span>앞쪽 비스듬히 1</span></button>
+              <button class="shot" type="button" data-src="benz_04.jpg" data-cap="앞쪽 비스듬히 2"><img src="benz_04.jpg" alt="벤츠 E220d 앞쪽 비스듬히" loading="lazy"><span>앞쪽 비스듬히 2</span></button>
+              <button class="shot" type="button" data-src="benz_06.jpg" data-cap="뒤쪽 옆면"><img src="benz_06.jpg" alt="벤츠 E220d 뒤쪽 옆면" loading="lazy"><span>뒤쪽 옆면</span></button>
+              <button class="shot" type="button" data-src="benz_07.jpg" data-cap="후면"><img src="benz_07.jpg" alt="벤츠 E220d 후면" loading="lazy"><span>후면</span></button>
+              <button class="shot" type="button" data-src="benz_09.jpg" data-cap="실내 전체"><img src="benz_09.jpg" alt="벤츠 E220d 실내 전체" loading="lazy"><span>실내 전체</span></button>
+              <button class="shot" type="button" data-src="benz_10.jpg" data-cap="대시보드"><img src="benz_10.jpg" alt="벤츠 E220d 대시보드" loading="lazy"><span>대시보드</span></button>
+              <button class="shot" type="button" data-src="benz_11.jpg" data-cap="와이드 디스플레이 화면"><img src="benz_11.jpg" alt="벤츠 E220d 와이드 디스플레이" loading="lazy"><span>와이드 디스플레이 화면</span></button>
+              <button class="shot" type="button" data-src="benz_12.jpg" data-cap="계기판"><img src="benz_12.jpg" alt="벤츠 E220d 계기판" loading="lazy"><span>계기판</span></button>
+              <button class="shot" type="button" data-src="benz_16.jpg" data-cap="트렁크"><img src="benz_16.jpg" alt="벤츠 E220d 트렁크" loading="lazy"><span>트렁크</span></button>
+            </div>
+          </div>
+        </details>
+
+
+      </div>
+    </div>
+  </section>
+  <section id="video">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>영상</h2>
+        <p>중고차 이야기와 일상 기록을 유튜브 영상으로 모았어요.</p>
+      </div>
+      <div class="chips" role="group" aria-label="영상 분류" data-filter="videos">
+        <button class="chip" type="button" data-f="all" aria-pressed="true">전체</button>
+        <button class="chip" type="button" data-f="car" aria-pressed="false">중고차 이야기</button>
+        <button class="chip" type="button" data-f="daily" aria-pressed="false">고니 일상</button>
+      </div>
+      <div class="videos">
+<figure data-cat="car">
+          <a class="yt" href="https://youtube.com/shorts/7U_9azzd4BU" target="_blank" rel="noopener"><img src="rexton5848_01.jpg" alt="더 뉴 렉스턴 스포츠 4WD 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>더 뉴 렉스턴 스포츠 4WD 22년 5월식<span>성능기록부 사고이력·단순수리 없음. AI 음성을 사용했습니다. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure class="wide" data-cat="daily">
+          <a class="yt" href="https://youtu.be/y7pu_q_5CKk" target="_blank" rel="noopener"><img src="busan_market_longform.jpg" alt="부산 깡통시장 국제시장 당일치기 롱폼 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>부산 깡통시장·국제시장 당일치기, 어묵 시식과 밀면 4그릇<span>대전에서 출발한 일요일 하루. 직접 녹음한 롱폼입니다. 누르면 유튜브에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="daily">
+          <a class="yt" href="https://youtube.com/shorts/vVNfzbGFgcY" target="_blank" rel="noopener"><img src="busan_market_oden_short.jpg" alt="부산 국제시장 어묵 시식 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>부산 국제시장 어묵 시식 두 곳<span>저희 입맛에는 고래사어묵. 합계 71,500원. AI 음성을 사용했습니다. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="daily">
+          <a class="yt" href="https://youtube.com/shorts/qWA1WCfEBqg" target="_blank" rel="noopener"><img src="busan_market_food_short.jpg" alt="부산 깡통시장 깡통사거리분식 육전 물밀면 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>부산 깡통시장 점심 4그릇 46,000원<span>깡통사거리분식 깡통떡볶이 6,000원, 깡통순대 6,000원, 육전 물밀면 8,500원 ×4. AI 음성을 사용했습니다. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="car">
+          <a class="yt" href="https://youtube.com/shorts/uccm-HBrlwg" target="_blank" rel="noopener"><img src="battery_pass_short.jpg" alt="엔카 배터리PASS 전기차 확인 항목 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>엔카 배터리PASS 전기차, 무엇을 확인할까?<span>성능지수·전압 편차·파손 여부 세 가지. 측정 시점 기준 정보이며 앞으로의 성능을 보증하지 않습니다. AI 음성을 사용했습니다. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="car">
+          <a class="yt" href="https://youtube.com/shorts/U9TDO-N8vEw" target="_blank" rel="noopener"><img src="benz_7039_short.jpg" alt="벤츠 E220d 4MATIC AMG 라인 성능기록부 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>3천만원대 중반 벤츠 E220d 4MATIC AMG 라인, 어라운드 뷰·헤드업 디스플레이<span>22년 2월식, 7만km대. 성능기록부 사고이력 없음, 교환 도어 1곳. AI 음성을 사용했습니다. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="car">
+          <a class="yt" href="https://youtube.com/shorts/xgHRSXz6cyw" target="_blank" rel="noopener"><img src="kona_5365_short.jpg" alt="현대 디 올 뉴 코나 모던 성능기록부 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>1천만원대 중반 코나 모던, 성능기록부 교환 1곳·판금 1곳<span>23년 4월식, 11만km대. 성능기록부 사고이력 없음, 교환 트렁크 리드, 판금 도어 1곳. AI 음성을 사용했습니다. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="car">
+          <a class="yt" href="https://youtube.com/shorts/AE3peLZLSJY" target="_blank" rel="noopener"><img src="k7_7679_short.jpg" alt="K7 프리미어 3.0 재도장 과정 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>1천만원대 초반 K7 프리미어 3.0, 재도장 과정까지<span>19년 10월식 20년형, 167,570km. 성능기록부 사고·단순수리·교환·판금 표시 없음. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="daily">
+          <a class="yt" href="https://youtube.com/shorts/JplUFFTfsJk" target="_blank" rel="noopener"><img src="soplus_short.jpg" alt="관저동 참숯 생갈비 소플러스 특급 생갈비 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>관저동 참숯 생갈비 소플러스, 특급 생갈비 4인분 79,000원<span>레인보우 골프 연습장 정기 모임 뒤 9명이 먹은 자리, 합계 251,000원. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="daily">
+          <a class="yt" href="https://youtu.be/8euW9MTpils" target="_blank" rel="noopener"><img src="olgaengi_long.jpg" alt="옥천 올갱이마을 올갱이전골 해장국 롱폼 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>옥천 올갱이마을 저녁 식사, 올갱이전골·전·해장국 롱폼 2분 20초<span>12월에 문을 연 친구 가게(옥천읍 향수길 75, 월요일 휴무). 누르면 유튜브에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="daily">
+          <a class="yt" href="https://youtube.com/shorts/qh5gmlWDTEE" target="_blank" rel="noopener"><img src="olgaengi_short.jpg" alt="옥천 올갱이마을 올갱이전골 해장국 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>옥천 올갱이마을, 친구가 새로 연 올갱이전골·해장국 식당<span>12월에 문을 연 친구 가게(옥천읍 향수길 75, 월요일 휴무). 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="daily">
+          <a class="yt" href="https://youtube.com/shorts/hE2tS3CtxrM" target="_blank" rel="noopener"><img src="jinwonsou_short.jpg" alt="대전 봉명동 진원소우 소고기 무한리필 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>대전 봉명동 진원소우, 소고기 무한리필 성인 29,000원<span>월요일 저녁 사무실 회식(가게 메뉴 화면 기준). 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="daily">
+          <a class="yt" href="https://youtube.com/shorts/dqVygnWB180" target="_blank" rel="noopener"><img src="hanyul_short.jpg" alt="한율 어린쑥 토너 플루이드 후기 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>한율 어린쑥 토너·플루이드 한 달 사용 후기<span>직접 구매해서 쓴 후기입니다. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="car">
+          <a class="yt" href="https://youtube.com/shorts/J-cd-3RZhxw" target="_blank" rel="noopener"><img src="niro_ev_short.jpg" alt="니로 EV 에어 배터리 SOH 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>1천만원대 중반 전기차, 니로 EV 에어<span>22년 12월식. 배터리 SoH 99.9%(엔카 진단 화면 기준), 성능기록부 교환 4곳. AI 음성을 사용했습니다. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="daily">
+          <a class="yt" href="https://youtube.com/shorts/-wjUAxgLG-g" target="_blank" rel="noopener"><img src="jungang_snack_short.jpg" alt="대전 중앙시장 간식 골목 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>대전 중앙시장 씨앗호떡과 수연분식 떡볶이<span>씨앗호떡 줄, 전과 튀김, 떡볶이 3,500원. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="car">
+          <a class="yt" href="https://youtube.com/shorts/Cv9v3WbQ_Jo" target="_blank" rel="noopener"><img src="k5_sold_short.jpg" alt="새 주인을 만난 LPG K5 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>새 주인을 만난 LPG K5<span>2013년식 기아 K5 LPG 출고. 대전 유성 오토월드 차팔고니. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="daily">
+          <a class="yt" href="https://youtube.com/shorts/HDGGS8ZwS7k" target="_blank" rel="noopener"><img src="nhatrang_short2.jpg" alt="나트랑 골프여행 먹거리 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>나트랑 골프여행에서 먹은 것<span>반미, 쌀국수, 가리비 구이, 바다포도, 코코넛 커피. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure class="wide" data-cat="daily">
+          <a class="yt" href="https://youtu.be/a9eG8ZHwVW8" target="_blank" rel="noopener"><img src="jungang_long.jpg" alt="대전 중앙시장 먹방 영상 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>대전 중앙시장 먹거리, 해녀와어부 48,000원<span>해녀와어부부터 씨앗호떡, 수연분식, 거북이순대, 스모프치킨까지 먹은 순서대로 3분 5초. 누르면 유튜브에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="car">
+          <a class="yt" href="https://youtube.com/shorts/xVPSnomqPy8" target="_blank" rel="noopener"><img src="warranty_short.jpg" alt="중고차 연장보증 6개월 1만km 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>중고차 연장보증, 6개월 1만km 얼마일까?<span>보증 부위와 보증료, 한도를 보증서로 읽어봤어요. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="car">
+          <a class="yt" href="https://youtube.com/shorts/AgsK_dS5cH8" target="_blank" rel="noopener"><img src="accident_short.jpg" alt="성능기록부 교환 5곳 사고차 구별법 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>성능기록부 교환 5곳, 사고차일까?<span>그랜저 GN7 실제 기록부로 읽은 사고차 구별법. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+<figure data-cat="car">
+          <a class="yt" href="https://youtube.com/shorts/cn65OT_yYf0" target="_blank" rel="noopener"><img src="k7_01.jpg" alt="K7 하이브리드 쇼츠 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>기아 올 뉴 K7 하이브리드<span>2018년식 하이브리드 준대형 세단. 누르면 유튜브 쇼츠에서 열려요</span></figcaption>
+        </figure>
+
+<figure class="wide" data-cat="daily">
+          <a class="yt" href="https://youtu.be/4rIo7KJ37ng" target="_blank" rel="noopener"><img src="nhatrang_long.jpg" alt="나트랑 골프여행 4라운드 영상 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>나트랑 골프여행 4라운드<span>골프장 세 곳, 네 번 라운딩과 먹거리, 밤 시내까지 4분 13초. 누르면 유튜브에서 열려요</span></figcaption>
+        </figure>
+
+<figure class="wide" data-cat="car">
+          <a class="yt" href="https://youtu.be/yzPa4i-qHy8" target="_blank" rel="noopener"><img src="cartalk01.jpg" alt="중고 전기차 살 때 딜러가 꼭 보는 3가지 영상 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>중고 전기차 살 때 딜러가 꼭 보는 3가지<span>배터리 상태, 배터리 보증 남은 기간, 보험이력과 하부. 차 안에서 이야기했어요. 누르면 유튜브에서 열려요</span></figcaption>
+        </figure>
+
+
+
+
+
+<figure class="wide" data-cat="car">
+          <a class="yt" href="https://youtu.be/xLAVwS6FhOI" target="_blank" rel="noopener"><img src="mini_longform.jpg" alt="미니쿠퍼 도어락 버튼 수리부터 출고까지 영상 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>팔기 전에 고쳐서 팝니다, 미니쿠퍼 수리 출고기<span>도어락 버튼이 눌리지 않는 미니쿠퍼를 정비소에서 배선째 교체하고, 세차한 뒤 출고하기까지. 누르면 유튜브에서 열려요</span></figcaption>
+        </figure>
+<figure class="wide" data-cat="daily">
+          <a class="yt" href="https://youtu.be/X_kj-HHktH0" target="_blank" rel="noopener"><img src="vlog_commute.jpg" alt="대전 오토월드 출근길 브이로그 영상 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>대전 오토월드 출근길<span>주차장에서 걸어가는 길, 오토월드 건물, 하나모터스 사무실까지 담은 출근길 영상입니다. 누르면 유튜브에서 열려요</span></figcaption>
+        </figure>
+
+
+
+<figure class="wide" data-cat="car">
+          <a class="yt" href="https://youtu.be/YSW2Bn1UEf0" target="_blank" rel="noopener"><img src="casper_part1.jpg" alt="중고차 캐스퍼 출고 준비 1편 영상 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>중고차 캐스퍼 출고 준비 1편<span>도착부터 주차장 둘러보기, 외관 점검까지. 누르면 유튜브에서 열려요</span></figcaption>
+        </figure>
+<figure class="wide" data-cat="car">
+          <a class="yt" href="https://youtu.be/L8juG_QSc0U" target="_blank" rel="noopener"><img src="casper_part2.jpg" alt="중고차 캐스퍼 출고 준비 2편 영상 썸네일" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+          <figcaption>중고차 캐스퍼 출고 준비 2편<span>엔진룸 점검부터 출고 장소 소개, 고객 배웅까지. 누르면 유튜브에서 열려요</span></figcaption>
+        </figure>
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="more"><button type="button" data-more="videos">영상 더 보기</button></div>
+    </div>
+  </section>
+  <section id="blog">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>블로그 글 모음</h2>
+        <p>네이버 블로그에 올린 글 가운데 최근 이야기예요.</p>
+      </div>
+      <div class="chips" role="group" aria-label="블로그 분류" data-filter="blog-posts">
+        <button class="chip" type="button" data-f="all" aria-pressed="true">전체</button>
+        <button class="chip" type="button" data-f="car" aria-pressed="false">중고차</button>
+        <button class="chip" type="button" data-f="daily" aria-pressed="false">일상·여행</button>
+      </div>
+      <div class="posts" id="blog-posts">
+        <article class="post" data-cat="daily">
+          <span class="cat">일상 · 맛집</span>
+          <img src="blog_soplus.jpg" alt="관저동 참숯 생갈비 소플러스 특급 생갈비" loading="lazy" style="width:100%;height:auto;border-radius:6px">
+          <h3>스크린 한 게임 치고 간 관저동 참숯 생갈비, 소플러스 특급 생갈비 79,000원</h3>
+          <p>레인보우 골프 연습장 분들과 스크린골프를 치고 들른 참숯 생갈비 전문점입니다. 특급 생갈비와 후식 냉면 1,000원, 누룽지탕 이야기를 적었어요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224526232566" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="car">
+          <span class="cat">중고차</span>
+          <img src="blog_rexton3158.jpg" alt="사고 표시 없는 렉스턴 스포츠 4WD 카키색" loading="lazy" style="width:100%;height:auto;border-radius:6px">
+          <h3>짐 싣고 눈길 다니는 분께, 사고 표시 없는 렉스턴 스포츠 4WD 22년식</h3>
+          <p>성능기록부에 사고이력·단순수리·교환·판금 표시가 없는 렉스턴 스포츠 4WD입니다. 22년 3월식, 10만km대, 1천만원대 후반이에요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224525381211" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="daily">
+          <span class="cat">일상 · 여행</span>
+          <img src="blog_pohang_jukdo.jpg" alt="가방끈 찾으러 부산까지, 포항 죽도시장" loading="lazy" style="width:100%;height:auto;border-radius:6px">
+          <h3>가방끈 하나 찾으러 대전에서 부산, 그 길로 포항 죽도시장까지</h3>
+          <p>지난주 가방에서 빠진 끈을 찾으러 윗집 형님네와 다시 부산에 갔다가, 눈비 속에 포항 죽도시장까지 다녀왔어요. 칼제비, 카스테라, 과메기 이야기입니다.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224525135991" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="car">
+          <span class="cat">중고차</span>
+          <img src="blog_rexton5848.jpg" alt="중고 렉스턴 스포츠 1천만원대 중반 4WD" loading="lazy" style="width:100%;height:auto;border-radius:6px">
+          <h3>평일엔 짐, 주말엔 가족. 1천만원대 중반 렉스턴 스포츠 4WD</h3>
+          <p>평일에는 공구와 짐을 싣고 주말에는 가족과 타는 분께 맞는 22년 5월식 렉스턴 스포츠입니다. 옵션과 성능기록부를 사진으로 정리했어요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224525011667" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="daily">
+          <span class="cat">일상 · 여행</span>
+          <img src="blog_busan_market.jpg" alt="부산 깡통사거리분식 육전 물밀면 4그릇" loading="lazy" style="width:100%;height:auto;border-radius:6px">
+          <h3>부산 깡통시장 당일치기, 깡통사거리분식 육전 물밀면 4그릇 46,000원 (대전 출발)</h3>
+          <p>비 때문에 못 봤던 부산 시장을 12월에 다시 다녀왔어요. 깡통사거리분식 점심 4그릇 46,000원, 고래사어묵, 국제시장 지하상가까지 당일치기 기록입니다.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224524630949" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="car">
+          <span class="cat">중고차</span>
+          <img src="blog_battery_pass.jpg" alt="엔카 배터리PASS 전기차 확인 항목" loading="lazy" style="width:100%;height:auto;border-radius:6px">
+          <h3>엔카 배터리PASS 전기차, 뭘 확인한 걸까? 성능지수·전압 편차·파손 여부</h3>
+          <p>엔카진단 무사고 전기차 중에서 배터리 성능지수, 전압 편차, 파손 여부 세 가지를 확인한 차에 붙는 표시입니다. 측정 시점 기준 정보이고 앞으로의 성능을 보증하지 않는다는 점까지 엔카 공식 안내 기준으로 정리했습니다.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224522788406" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="car">
+          <span class="cat">중고차</span>
+          <img src="blog_benz_7039.jpg" alt="벤츠 E220d 4MATIC AMG 라인 22년 2월식 성능기록부" loading="lazy" style="width:100%;height:auto;border-radius:6px">
+          <h3>3천만원대 중반 벤츠 E220d 22년식, 성능기록부 교환 부위까지 확인했어요</h3>
+          <p>22년 2월식, 디젤 4MATIC AMG 라인, 7만km대. 엔카 체크 옵션과 성능기록부(사고이력 없음, 단순수리 있음, 교환 도어 1곳)를 그대로 정리했습니다.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224522696589" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="car">
+          <span class="cat">중고차</span>
+          <img src="blog_kona_5365.jpg" alt="코나 모던 23년 4월식 성능기록부" loading="lazy" style="width:100%;height:auto;border-radius:6px">
+          <h3>1천만원대 중반 코나 모던 23년식, 성능기록부 교환·판금 부위까지 확인했어요</h3>
+          <p>23년 4월식, 가솔린 1.6 터보 2WD, 11만 2천km대. 성능기록부의 교환(트렁크 리드 1곳)·판금(도어 1곳)과 옵션을 그대로 정리했습니다.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224521580376" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="car">
+          <span class="cat">중고차</span>
+          <img src="blog_k7_7679.jpg" alt="K7 프리미어 3.0 19년 10월식 재도장 과정" loading="lazy" style="width:100%;height:auto;border-radius:6px">
+          <h3>대전 중고차 K7 프리미어 3.0, 재도장 과정과 성능기록부까지 그대로 보여드려요</h3>
+          <p>19년 10월식 20년형, 167,570km, 1천만원대 초반. 경매장 인수부터 재도장·광택, 성능기록부(사고·단순수리·교환·판금 표시 없음)까지 정리했습니다.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224521560215" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="daily">
+          <span class="cat">일상 · 맛집</span>
+          <img src="blog_olgaengi.jpg" alt="옥천 올갱이마을 올갱이전골" loading="lazy" style="width:100%;height:auto;border-radius:6px">
+          <h3>옥천 올갱이전골 맛집 올갱이마을, 친구가 새로 연 식당에 다녀왔어요</h3>
+          <p>12월에 문을 연 친구 가게에서 올갱이전골, 올갱이전, 해장국을 먹었어요. 메뉴와 가격, 영업시간을 정리했습니다.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224521435525" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="daily">
+          <span class="cat">일상 · 맛집</span>
+          <img src="blog_jinwonsou.jpg" alt="대전 봉명동 진원소우 소고기 무한리필" loading="lazy" style="width:100%;height:auto;border-radius:6px">
+          <h3>대전 봉명동 소고기 무한리필 진원소우, 1인 29,000원 예약하고 다녀왔어요</h3>
+          <p>대전 유성 봉명동 소고기 무한리필 집에 예약하고 다녀왔어요. 1인 29,000원이고, 먹은 것과 가격을 정리했습니다.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224517031329" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="daily">
+          <span class="cat">일상 · 직접 구매 후기</span>
+          <img src="blog_hanyul.jpg" alt="한율 어린쑥 수분진정 토너와 플루이드" loading="lazy" style="width:100%;height:auto;border-radius:6px">
+          <h3>한율 어린쑥 토너 플루이드 직접 구매 후기, 남자가 한 달 넘게 써 봤어요</h3>
+          <p>직접 구매해서 한 달 넘게 쓴 후기입니다. 가려움 없이 쓰고, 잘 스며들고, 향이 은은했어요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224515548417" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post">
+          <span class="cat">공지 · 처음 오신 분께</span>
+          <img src="blog_notice_start.jpg" alt="대전 오토월드 중고차 딜러가 쓰는 블로그, 처음 오신 분께" loading="lazy" style="width:100%;height:auto;border-radius:6px">
+          <h3>대전 오토월드 중고차 딜러가 쓰는 블로그, 처음 오신 분께</h3>
+          <p>이 블로그에 있는 글의 종류와 차량 문의 방법을 안내하는 글입니다.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224513426653" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="daily">
+          <span class="cat">여행</span>
+          <h3>나트랑 골프여행 4라운드 후기, KN링크스·다이아몬드베이·빈펄랜드</h3>
+          <p>베트남 나트랑에서 3곳 4라운드를 치고, 먹은 것까지 일정 순서대로 정리했어요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224513356999" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="daily">
+          <span class="cat">일상</span>
+          <h3>대전 중앙시장 야시장 먹거리, 해녀와어부 48,000원</h3>
+          <p>해녀와어부, 씨앗호떡, 수연분식 떡볶이, 거북이순대, 스모프치킨까지 먹은 순서대로 가격과 함께 정리했어요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224512056559" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="car">
+          <span class="cat">중고차</span>
+          <h3>중고차 연장보증, 6개월 1만km에 얼마일까요?</h3>
+          <p>기본 보증 1개월 2,000km를 6개월 1만km로 늘리는 연장보증. 보증 부위, 보증료, 한도와 자기부담금을 보증서 기준으로 정리했어요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224511247005" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="car">
+          <span class="cat">중고차</span>
+          <h3>성능기록부 X·W 표시, 실제 기록부로 읽어봤습니다</h3>
+          <p>그랜저 GN7 기록부로 교환 5곳을 읽어요. 외판 교환은 단순수리, 프론트 패널은 주요 골격이라 사고 이력입니다.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224511151711" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="car">
+          <span class="cat">중고차</span>
+          <h3>하이브리드 준대형 세단 찾는다면, 대전오토월드 K7 하이브리드</h3>
+          <p>2018년식 올 뉴 K7 하이브리드. 교환 이력과 엔카 보험이력까지 있는 그대로 정리했어요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224511052353" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="car">
+          <span class="cat">중고차</span>
+          <h3>13만km 그랜저 GN7, 연장보증 넣고 나주로 탁송 출고했어요</h3>
+          <p>블루링크 확인, 6개월 1만km 연장보증, 비 오는 날 탁송 출고까지 순서대로 정리했어요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224509536164" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="daily">
+          <span class="cat">일상</span>
+          <h3>둔산동에 잔디 루프탑 있는 술집, 후배가 인수한 채플린</h3>
+          <p>입구의 채플린 인형, 다트와 당구대, 단체 룸과 잔디 루프탑. 닭강정과 어묵탕까지 먹고 왔어요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224508533013" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="car">
+          <span class="cat">중고차</span>
+          <h3>14만km 탄 2023 니로 EV, 보험이력까지 다 공개합니다</h3>
+          <p>법인 렌트로 쓰던 니로 EV 에어. 보험이력과 교환·판금 이력을 그대로 담았어요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224507121544" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="daily">
+          <span class="cat">일상</span>
+          <h3>방동저수지 밤 분수쇼</h3>
+          <p>물줄기가 시작되는 순간부터 보랏빛 물벽, 무지개 곡선까지 담았어요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224507038678" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="daily">
+          <span class="cat">일상</span>
+          <h3>대전 방동저수지 단풍 산책</h3>
+          <p>노란 단풍길과 호숫가 산책로, 버드나무 전망대까지 걸었어요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224506021751" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="car">
+          <span class="cat">중고차</span>
+          <h3>기아 EV6 롱레인지 2WD 어스 매물 소개</h3>
+          <p>프레임 정상, 배터리 성능까지 확인한 EV6 이야기예요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224488776794" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="car">
+          <span class="cat">중고차</span>
+          <h3>첫차로 아반떼MD 프리미어</h3>
+          <p>보험이력과 성능점검 내용을 그대로 담은 아반떼MD 후기예요.</p>
+          <a class="go" href="https://blog.naver.com/idjooa/224487161245" target="_blank" rel="noopener">블로그에서 읽기</a>
+        </article>
+        <article class="post" data-cat="daily">
+          <span class="cat">여행</span>
+          <h3>부산 여행 시리즈</h3>
+          <p>국제시장과 깡통시장을 걸으며 정리한 부산 여행 이야기예요.</p>
+          <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:6px 20px">
+            <a class="go" href="https://blog.naver.com/idjooa/224480530746" target="_blank" rel="noopener">1편 읽기</a>
+            <a class="go" href="https://blog.naver.com/idjooa/224481934216" target="_blank" rel="noopener">2편 읽기</a>
+            <a class="go" href="https://blog.naver.com/idjooa/224484404206" target="_blank" rel="noopener">3편 읽기</a>
+            <a class="go" href="https://blog.naver.com/idjooa/224502556945" target="_blank" rel="noopener">마무리 2편 읽기</a>
+            <a class="go" href="#video">쇼폼 보기</a>
+          </div>
+        </article>
+      </div>
+      <div class="more"><button type="button" data-more="blog-posts">블로그 글 더 보기</button></div>
+    </div>
+  </section>
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>고니 일상</h2>
+        <p>평일에는 차를 사고팔고, 쉬는 날에는 밖으로 나가요. 이름은 시동 거는 고니, 사업 이름은 차팔고니예요.</p>
+      </div>
+      <div class="about">
+        <div class="card">
+          <h3>본업은 중고차예요</h3>
+          <p>경매장에서 직접 차를 보고 매입해서, 대전 오토월드에서 손님을 만나요.</p>
+          <p>국산 가성비 세단과 SUV, 준중형 차량, 전기차와 하이브리드를 주로 다뤄요.</p>
+          <ul style="margin-top:16px">
+            <li>허위매물 없이 정직하게</li>
+            <li>보험이력과 상태는 숨기지 않고 담담하게</li>
+            <li>투명한 거래가 제일 큰 약속이에요</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>쉬는 날의 취미예요</h3>
+          <ul>
+            <li>캠핑: 카라반과 루프탑 텐트로 떠나요</li>
+            <li>사진: 풍경과 캠핑장의 순간을 담아요</li>
+            <li>여행: 걷고 먹고 기록해요</li>
+            <li>골프: 틈날 때 필드에 나가요</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="gear">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>캠핑 장비와 카메라</h2>
+        <p>이 조합으로 캠핑장을 다니고 있어요.</p>
+      </div>
+      <details class="fold"><summary>장비 목록 펼치기</summary><div class="fold-body"><dl class="gear" style="margin:0">
+        <div><dt>차량</dt><dd>카니발 4세대 7인승 리무진 시그니처</dd></div>
+        <div><dt>루프탑 텐트</dt><dd>아이캠퍼 3.0</dd></div>
+        <div><dt>카라반</dt><dd>텐트라반 소형 카라반</dd></div>
+        <div><dt>전실</dt><dd>에어텐트</dd></div>
+        <div><dt>난방</dt><dd>미니맥스 화목난로</dd></div>
+        <div><dt>카메라</dt><dd>소니 a7c2, 삼양 35mm f1.8, 삼양 60-180mm f2.8</dd></div>
+      </dl></div></details>
+    </div>
+  </section>
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>갤러리</h2>
+        <p>청주 현도 캠핑장에서 할로윈 데이를 보낸 날의 기록이에요. 사진을 누르면 크게 볼 수 있어요.</p>
+      </div>
+      <details class="fold"><summary>사진 8장 펼치기</summary><div class="fold-body"><div class="grid">
+        <button class="shot" type="button" data-src="fence.jpg" data-cap="억새밭 옆 로프 울타리 길"><img src="fence.jpg" alt="억새밭과 로프 울타리, 멀리 보이는 산" loading="lazy"><span>억새밭 옆 로프 울타리 길</span></button>
+        <button class="shot" type="button" data-src="reed.jpg" data-cap="햇살에 반짝이는 억새 이삭"><img src="reed.jpg" alt="파란 하늘 아래 억새 이삭 클로즈업" loading="lazy"><span>햇살에 반짝이는 억새 이삭</span></button>
+        <button class="shot" type="button" data-src="meadow.jpg" data-cap="탁 트인 가을 잔디밭"><img src="meadow.jpg" alt="산자락이 보이는 넓은 잔디밭" loading="lazy"><span>탁 트인 가을 잔디밭</span></button>
+        <button class="shot" type="button" data-src="food.jpg" data-cap="그리들 위 마늘종과 닭 모래집"><img src="food.jpg" alt="그리들에서 구워지는 마늘종과 닭 모래집" loading="lazy"><span>그리들 위 마늘종과 닭 모래집</span></button>
+        <button class="shot" type="button" data-src="halloween.jpg" data-cap="할로윈 장식으로 꾸민 사이트"><img src="halloween.jpg" alt="해골과 호박 조명으로 꾸민 할로윈 캠핑 사이트" loading="lazy"><span>할로윈 장식으로 꾸민 사이트</span></button>
+        <button class="shot" type="button" data-src="candy.jpg" data-cap="아이들을 기다리는 사탕 테이블"><img src="candy.jpg" alt="사탕과 해골 촛대가 놓인 테이블" loading="lazy"><span>아이들을 기다리는 사탕 테이블</span></button>
+        <button class="shot" type="button" data-src="booth.jpg" data-cap="트릭 오어 트릿 부스"><img src="booth.jpg" alt="할로윈 배경 천을 건 트릭 오어 트릿 부스" loading="lazy"><span>트릭 오어 트릿 부스</span></button>
+        <button class="shot" type="button" data-src="stove.jpg" data-cap="쌀쌀한 밤의 화목난로 불멍"><img src="stove.jpg" alt="텐트 안에서 타오르는 화목난로" loading="lazy"><span>쌀쌀한 밤의 화목난로 불멍</span></button>
+      </div></div></details>
+    </div>
+  </section>
+  <section id="gallery-bangdong">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>방동저수지 단풍</h2>
+        <p>대전 방동저수지에서 단풍 산책을 한 날의 기록이에요. 사진을 누르면 크게 볼 수 있어요.</p>
+      </div>
+      <details class="fold"><summary>사진 8장 펼치기</summary><div class="fold-body"><div class="grid">
+        <button class="shot" type="button" data-src="bangdong_01.jpg" data-cap="방동저수지 전경"><img src="bangdong_01.jpg" alt="방동저수지 전경" loading="lazy"><span>방동저수지 전경</span></button>
+        <button class="shot" type="button" data-src="bangdong_03.jpg" data-cap="호숫가 산책로"><img src="bangdong_03.jpg" alt="호숫가 산책로" loading="lazy"><span>호숫가 산책로</span></button>
+        <button class="shot" type="button" data-src="bangdong_04.jpg" data-cap="노란 단풍길"><img src="bangdong_04.jpg" alt="노란 단풍길" loading="lazy"><span>노란 단풍길</span></button>
+        <button class="shot" type="button" data-src="bangdong_05.jpg" data-cap="둥근 조형물"><img src="bangdong_05.jpg" alt="둥근 조형물" loading="lazy"><span>둥근 조형물</span></button>
+        <button class="shot" type="button" data-src="bangdong_06.jpg" data-cap="작은 오두막"><img src="bangdong_06.jpg" alt="작은 오두막" loading="lazy"><span>작은 오두막</span></button>
+        <button class="shot" type="button" data-src="bangdong_08.jpg" data-cap="무지개 의자"><img src="bangdong_08.jpg" alt="무지개 의자" loading="lazy"><span>무지개 의자</span></button>
+        <button class="shot" type="button" data-src="bangdong_10.jpg" data-cap="버드나무 전망대"><img src="bangdong_10.jpg" alt="버드나무 전망대" loading="lazy"><span>버드나무 전망대</span></button>
+        <button class="shot" type="button" data-src="bangdong_11.jpg" data-cap="호수 전체"><img src="bangdong_11.jpg" alt="방동저수지 호수 전체" loading="lazy"><span>호수 전체</span></button>
+      </div></div></details>
+    </div>
+  </section>
+  <section id="links">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>SNS와 영상 링크</h2>
+        <p>궁금한 점은 카카오톡이나 SNS로 편하게 남겨 주세요.</p>
+      </div>
+      <div class="links">
+        <a class="link" href="https://pf.kakao.com/_kbiGb/chat" target="_blank" rel="noopener"><b>카카오톡 채널</b><span>차량 문의는 채팅으로</span></a>
+        <a class="link" href="https://www.instagram.com/idjooa/"><b>인스타그램</b><span>릴스와 일상 사진</span></a>
+        <a class="link" href="https://www.tiktok.com/@idjooa" target="_blank" rel="noopener"><b>틱톡</b><span>중고차와 일상 영상</span></a>
+        <a class="link" href="https://www.youtube.com/@idjooa" target="_blank" rel="noopener"><b>유튜브 쇼츠</b><span>숏폼 영상</span></a>
+        <a class="link" href="https://blog.naver.com/idjooa" target="_blank" rel="noopener"><b>네이버 블로그</b><span>후기와 여행 기록</span></a>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>오시는 길</h2>
+        <p>차는 직접 보셔야 마음이 놓이죠. 편하게 들러 주세요.</p>
+      </div>
+      <dl class="gear" style="margin:0">
+        <div><dt>매장</dt><dd>대전 오토월드 하나모터스</dd></div>
+        <div><dt>위치</dt><dd>2층 221호</dd></div>
+        <div><dt>주소</dt><dd>대전 유성구 유성대로510</dd></div>
+        <div><dt>지도</dt><dd><a href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%98%A4%ED%86%A0%EC%9B%94%EB%93%9C" target="_blank" rel="noopener">네이버 지도에서 대전 오토월드 보기</a></dd></div>
+        <div><dt>카카오톡</dt><dd><a href="https://pf.kakao.com/_kbiGb/chat" target="_blank" rel="noopener">채널 차팔고니, 채팅으로 문의</a></dd></div>
+        <div><dt>전화</dt><dd><a href="tel:01044794136">010-4479-4136</a></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="road" aria-hidden="true"></div>
+    <p>시동 거는 고니 · 대전 오토월드 중고차 딜러 차팔고니 · 허위매물 없이 정직하게</p>
+    <p>차 문의: 카카오톡에서 차팔고니 검색 · 전화 010-4479-4136 · <a href="https://link.inpock.co.kr/chapalgoni" target="_blank" rel="noopener">모든 링크</a></p>
+  </div>
+</footer>
+
+</div>
+
+<div class="cta-bar" aria-label="문의">
+  <a class="solid" href="https://pf.kakao.com/_kbiGb/chat" target="_blank" rel="noopener">카톡 문의</a>
+  <a href="tel:01044794136">전화하기</a>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+  <button type="button" id="lb-close">닫기</button>
+  <button type="button" class="nav prev" id="lb-prev" aria-label="이전 사진">이전</button>
+  <button type="button" class="nav next" id="lb-next" aria-label="다음 사진">다음</button>
+  <img id="lb-img" src="" alt="">
+  <p id="lb-cap"></p>
+</div>
+
+<script>
+(function(){
+  var box=document.getElementById('lightbox'),img=document.getElementById('lb-img'),cap=document.getElementById('lb-cap'),closeBtn=document.getElementById('lb-close'),last=null;
+  var list=[],idx=0;
+  function show(i){idx=(i+list.length)%list.length;var b=list[idx];img.src=b.getAttribute('data-src');img.alt=b.querySelector('img').alt;cap.textContent=b.getAttribute('data-cap')+'  ('+(idx+1)+' / '+list.length+')';}
+  function open(b){last=b;list=Array.prototype.slice.call(b.parentNode.querySelectorAll('.shot'));show(list.indexOf(b));box.classList.add('open');closeBtn.focus();}
+  function close(){box.classList.remove('open');img.src='';if(last){last.focus();}}
+  document.querySelectorAll('.shot').forEach(function(b){b.addEventListener('click',function(){open(b);});});
+  closeBtn.addEventListener('click',close);
+  img.addEventListener('click',function(){show(idx+1);});
+  document.getElementById('lb-next').addEventListener('click',function(){show(idx+1);});
+  document.getElementById('lb-prev').addEventListener('click',function(){show(idx-1);});
+  var tx=null;
+  box.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  box.addEventListener('touchend',function(e){if(tx===null){return;}var dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>50){show(dx<0?idx+1:idx-1);}},{passive:true});
+  box.addEventListener('click',function(e){if(e.target===box){close();}});
+  document.addEventListener('keydown',function(e){if(!box.classList.contains('open')){return;}if(e.key==='Escape'){close();}else if(e.key==='ArrowRight'){show(idx+1);}else if(e.key==='ArrowLeft'){show(idx-1);}});
+})();
+</script>
+
+
+
+<script>
+(function(){
+  var cfg={'videos':{sel:'#video .videos',limit:6,label:'영상'},'blog-posts':{sel:'#blog-posts',limit:6,label:'블로그 글'}};
+  var st={'videos':{f:'all',open:false},'blog-posts':{f:'all',open:false}};
+  function render(g){
+    var c=cfg[g],s=st[g],t=document.querySelector(c.sel);if(!t){return;}
+    var n=0;
+    t.querySelectorAll(':scope > [data-cat]').forEach(function(el){
+      var ok=(s.f==='all'||el.getAttribute('data-cat')===s.f);
+      if(ok){n++;}
+      el.hidden=!ok||(!s.open&&n>c.limit);
+    });
+    var b=document.querySelector('[data-more="'+g+'"]');
+    if(b){b.parentNode.hidden=(n<=c.limit);b.textContent=s.open?'접기':c.label+' 더 보기 ('+(n-c.limit)+')';}
+    var box=document.querySelector('.chips[data-filter="'+g+'"]');
+    if(box){box.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-f')===s.f?'true':'false');});}
+  }
+  document.querySelectorAll('.chips').forEach(function(box){
+    var g=box.getAttribute('data-filter');
+    box.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){st[g].f=c.getAttribute('data-f');st[g].open=false;render(g);});});
+  });
+  document.querySelectorAll('[data-more]').forEach(function(b){b.addEventListener('click',function(){var g=b.getAttribute('data-more');st[g].open=!st[g].open;render(g);});});
+  document.querySelectorAll('.start a[data-go]').forEach(function(a){a.addEventListener('click',function(){st.videos.f=a.getAttribute('data-go');st.videos.open=false;render('videos');});});
+  render('videos');render('blog-posts');
+})();
+document.querySelectorAll('details.car').forEach(function(d){d.addEventListener('toggle',function(){if(!d.open){d.querySelectorAll('video').forEach(function(v){v.pause();});}});});
+</script>
+</body>
+</html>
